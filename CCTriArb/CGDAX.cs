@@ -11,9 +11,12 @@ namespace CCTriArb
     {
         public CGDAX() : base()
         {
-            API_KEY = Properties.Settings.Default.GDAX_API_KEY;
+            /*API_KEY = Properties.Settings.Default.GDAX_API_KEY;
             API_SECRET = Properties.Settings.Default.GDAX_API_SECRET;
-            API_PASSPHRASE = Properties.Settings.Default.GDAX_API_PASSPHRASE;
+            API_PASSPHRASE = Properties.Settings.Default.GDAX_API_PASSPHRASE;*/
+            API_KEY = "key";
+            API_SECRET = "secret";
+            API_PASSPHRASE = "passphrase";
             api = new ExchangeGdaxAPI();
             api.LoadAPIKeysUnsecure(API_KEY, API_SECRET, API_PASSPHRASE);
             Name = api.Name;
